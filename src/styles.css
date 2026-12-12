@@ -1613,7 +1613,7 @@ svg {
 }
 @media (min-width: 1700px) {
   .topbar {
-    padding-left: max(32px, calc((100vw - 1600px)/2));
+    padding-left: max(32px, calc((100vw - 1600px) / 2));
   }
   .workspace {
     max-width: 1700px;
